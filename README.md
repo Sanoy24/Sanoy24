@@ -1,8 +1,8 @@
 # AI agent & backend developer
 
-**Python · Node.js/TypeScript · Go · React · Next.js**
+**Full-stack when the product needs it** · Python · Node.js/TypeScript · Go · React · Next.js
 
-I build AI agents that do real work for a business: reply to new leads, answer customer questions, and pull answers out of documents. They run on tested backends, connected to the tools you already use, like HubSpot, GoHighLevel, Twilio, Shopify and Stripe.
+I build AI agents that do real work for a business: reply to new leads, answer customer questions, and pull answers out of documents. They run on tested backends, connected to the tools you already use, like HubSpot, GoHighLevel, Twilio, Shopify and Stripe. I also build the frontend: React and Next.js dashboards, chat widgets and admin panels.
 
 I've spent 3+ years building payment backends in fintech, including for a banking super app with 2M+ users and 25M+ transactions. That's where I learned to write code that survives retries, duplicate webhooks and bad inputs. I graduated with distinction (top 3%) from 10 Academy's AI Agent and Forward Deployed Engineering program.
 
