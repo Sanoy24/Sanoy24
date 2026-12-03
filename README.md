@@ -1,6 +1,6 @@
 # AI agent & backend developer
 
-**Python · Node.js/TypeScript · Go · React**
+**Python · Node.js/TypeScript · Go · React · Next.js**
 
 I build AI agents that do real work for a business: reply to new leads, answer customer questions, and pull answers out of documents. They run on tested backends, connected to the tools you already use, like HubSpot, GoHighLevel, Twilio, Shopify and Stripe.
 
