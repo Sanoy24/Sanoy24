@@ -4,7 +4,7 @@
 
 I build AI agents that do real work for a business: reply to new leads, answer customer questions, and pull answers out of documents. They run on tested backends, connected to the tools you already use, like HubSpot, GoHighLevel, Twilio, Shopify and Stripe.
 
-I've spent 3+ years building payment backends in fintech, including for a banking app with 2M+ users. That's where I learned to write code that survives retries, duplicate webhooks and bad inputs. I graduated with distinction (top 3%) from 10 Academy's AI Agent and Forward Deployed Engineering program.
+I've spent 3+ years building payment backends in fintech, including for a banking super app with 2M+ users and 25M+ transactions. That's where I learned to write code that survives retries, duplicate webhooks and bad inputs. I graduated with distinction (top 3%) from 10 Academy's AI Agent and Forward Deployed Engineering program.
 
 Available for freelance projects. I'm on UTC+3, so I overlap with the European workday and the US morning.
 
