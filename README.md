@@ -1,6 +1,6 @@
 # Yonas Mekonnen
 
-Backend and AI engineer in Addis Ababa (UTC+3). I build payment systems and LLM agents in Python, TypeScript and Go.
+Full-stack engineer in Addis Ababa (UTC+3), strongest in backend and AI. I build payment systems, LLM agents and the React apps around them, in TypeScript, Python and Go.
 
 **Open to full-time roles and contracts**, remote or in Addis Ababa. I can work US Eastern hours.
 
@@ -8,7 +8,7 @@ Backend and AI engineer in Addis Ababa (UTC+3). I build payment systems and LLM 
 
 - Built transaction, authentication and role-based access APIs for a banking super app with 2M+ subscribers.
 - Delivered QR, payment-link and USSD payment flows for a bank's payment gateway used by 20,000+ merchants.
-- Built a live real-money platform alone, from nothing to launch, with a wallet where every change has a ledger entry and a unique key.
+- Built a live real-money platform alone, from nothing to launch: NestJS backend, React apps for players, agents and admins, and a wallet where every change has a ledger entry and a unique key.
 
 ## Selected projects
 
