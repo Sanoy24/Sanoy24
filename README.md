@@ -13,9 +13,9 @@ Backend and AI engineer in Addis Ababa (UTC+3). I build payment systems and LLM 
 ## Selected projects
 
 - **[fastapi-ecommerce](https://github.com/Sanoy24/fastapi-ecommerce)**: shop backend with Stripe payments. I fixed a bug where a crash could lose a payment, and [the pull request](https://github.com/Sanoy24/fastapi-ecommerce/pull/94) shows the failing test first.
+- **[tokenkitty](https://github.com/tokenkitty/tokenkitty)**: open-source dashboard for what a team spends on AI coding agents, in Go, PostgreSQL and React. Alpha, with a [live demo](https://tokenkitty-demo.duckdns.org).
 - **[escrow-marketplace-fullstack](https://github.com/Sanoy24/escrow-marketplace-fullstack)**: escrow payments through Chapa, with NestJS, PostgreSQL and React. Code excerpt from a marketplace in development.
 - **[conversion-engine](https://github.com/Sanoy24/conversion-engine)**: outreach agent that a person approves. Its classifier went from 22 to 30 correct out of 30 test cases, checked in CI.
-- **[ai-lead-agent](https://github.com/Sanoy24/ai-lead-agent)**: replies to new leads and syncs with HubSpot. [2-minute demo](https://youtu.be/X6X4b2D8GlA).
 - **[safe-fetch-mcp-server](https://github.com/Sanoy24/safe-fetch-mcp-server)**: lets AI agents read web pages without reaching private networks. Published on npm.
 
 [Portfolio](https://yonas-mekonnen-portfolio-zeta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yonassanoy/)
